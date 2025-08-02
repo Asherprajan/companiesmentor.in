@@ -1,0 +1,325 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 
+  Modern Business Website Design System 2024
+  Professional, clean, and accessible design with glass morphism effects
+*/
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@layer base {
+  :root {
+    /* Professional Color Palette */
+    --background: 0 0% 100%;
+    --foreground: 222 84% 4.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 84% 4.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 84% 4.9%;
+    --primary: 221 83% 53%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 222 84% 4.9%;
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 47%;
+    --accent: 210 40% 96%;
+    --accent-foreground: 222 84% 4.9%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 221 83% 53%;
+    --radius: 0.75rem;
+    
+    /* Brand Colors - Professional Blue Theme */
+    --brand-primary: 221 83% 53%; /* #3b82f6 */
+    --brand-secondary: 217 91% 60%; /* #2563eb */
+    --brand-accent: 262 83% 58%; /* #8b5cf6 */
+    --brand-success: 142 76% 36%; /* #16a34a */
+    --brand-warning: 38 92% 50%; /* #f59e0b */
+    --brand-error: 0 84% 60%; /* #ef4444 */
+    
+    /* Glass Morphism Colors */
+    --glass-bg: 0 0% 100%;
+    --glass-border: 214 32% 91%;
+    --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  }
+
+  .dark {
+    --background: 222 84% 4.9%;
+    --foreground: 210 40% 98%;
+    --card: 222 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+    --popover: 222 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 217 91% 60%;
+    --primary-foreground: 222 84% 4.9%;
+    --secondary: 217 33% 17%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 217 33% 17%;
+    --muted-foreground: 215 20% 65%;
+    --accent: 217 33% 17%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 217 33% 17%;
+    --input: 217 33% 17%;
+    --ring: 217 91% 60%;
+    
+    /* Dark Mode Brand Colors */
+    --brand-primary: 217 91% 60%;
+    --brand-secondary: 221 83% 53%;
+    --brand-accent: 262 83% 58%;
+    --brand-success: 142 76% 36%;
+    --brand-warning: 38 92% 50%;
+    --brand-error: 0 84% 60%;
+    
+    /* Dark Glass Morphism */
+    --glass-bg: 222 84% 4.9%;
+    --glass-border: 217 33% 17%;
+    --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+    background: linear-gradient(135deg, hsl(var(--background)) 0%, hsl(var(--muted)) 100%);
+    min-height: 100vh;
+  }
+  
+  /* Typography Scale */
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold tracking-tight;
+  }
+  
+  h1 {
+    @apply text-4xl md:text-5xl lg:text-6xl;
+  }
+  
+  h2 {
+    @apply text-3xl md:text-4xl lg:text-5xl;
+  }
+  
+  h3 {
+    @apply text-2xl md:text-3xl;
+  }
+  
+  h4 {
+    @apply text-xl md:text-2xl;
+  }
+  
+  h5 {
+    @apply text-lg md:text-xl;
+  }
+  
+  h6 {
+    @apply text-base md:text-lg;
+  }
+}
+
+@layer components {
+  /* Modern Button System */
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 text-sm font-semibold text-white bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-0.5 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 text-sm font-semibold text-blue-600 bg-white hover:bg-gray-50 border-2 border-blue-200 hover:border-blue-300 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-0.5 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 text-sm font-semibold text-gray-700 hover:text-blue-600 bg-transparent hover:bg-gray-100 rounded-xl transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  
+  /* Glass Morphism Components */
+  .glass {
+    @apply bg-white/80 backdrop-blur-xl border border-white/20 shadow-xl;
+  }
+  
+  .glass-card {
+    @apply bg-white/90 backdrop-blur-xl border border-white/30 shadow-2xl rounded-2xl;
+  }
+  
+  .glass-dark {
+    @apply bg-gray-900/80 backdrop-blur-xl border border-gray-800/30 shadow-xl;
+  }
+  
+  /* Modern Card System */
+  .card {
+    @apply bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 border border-gray-200/50;
+  }
+  
+  .card-hover {
+    @apply hover:-translate-y-2 hover:shadow-2xl transition-all duration-300;
+  }
+  
+  /* Professional Input Styles */
+  .input-modern {
+    @apply w-full px-4 py-3 text-sm border border-gray-300 rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-200 bg-white/80 backdrop-blur-sm;
+  }
+  
+  /* Section Spacing */
+  .section-padding {
+    @apply py-16 md:py-24;
+  }
+  
+  .container-modern {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  
+  /* Gradient Backgrounds */
+  .gradient-primary {
+    @apply bg-gradient-to-br from-blue-600 via-blue-700 to-indigo-800;
+  }
+  
+  .gradient-secondary {
+    @apply bg-gradient-to-br from-gray-50 via-blue-50 to-indigo-50;
+  }
+  
+  .gradient-accent {
+    @apply bg-gradient-to-br from-purple-600 via-blue-600 to-indigo-700;
+  }
+  
+  /* Text Utilities */
+  .text-gradient {
+    @apply bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent;
+  }
+  
+  .text-brand-primary {
+    @apply text-blue-600;
+  }
+  
+  .text-brand-secondary {
+    @apply text-indigo-600;
+  }
+  
+  .text-brand-accent {
+    @apply text-purple-600;
+  }
+  
+  .text-brand-success {
+    @apply text-green-600;
+  }
+  
+  .text-brand-warning {
+    @apply text-yellow-600;
+  }
+  
+  .text-brand-error {
+    @apply text-red-600;
+  }
+  
+  /* Background Utilities */
+  .bg-brand-primary {
+    @apply bg-blue-600;
+  }
+  
+  .bg-brand-secondary {
+    @apply bg-indigo-600;
+  }
+  
+  .bg-brand-accent {
+    @apply bg-purple-600;
+  }
+  
+  .bg-brand-success {
+    @apply bg-green-600;
+  }
+  
+  .bg-brand-warning {
+    @apply bg-yellow-600;
+  }
+  
+  .bg-brand-error {
+    @apply bg-red-600;
+  }
+  
+  /* Border Utilities */
+  .border-brand-primary {
+    @apply border-blue-600;
+  }
+  
+  .border-brand-secondary {
+    @apply border-indigo-600;
+  }
+  
+  .border-brand-accent {
+    @apply border-purple-600;
+  }
+  
+  /* Ring Utilities */
+  .ring-brand-primary {
+    @apply ring-blue-600;
+  }
+  
+  .ring-brand-secondary {
+    @apply ring-indigo-600;
+  }
+  
+  .ring-brand-accent {
+    @apply ring-purple-600;
+  }
+  
+  /* Animation Classes */
+  .animate-fade-in {
+    animation: fadeIn 0.6s ease-out;
+  }
+  
+  .animate-slide-up {
+    animation: slideUp 0.8s ease-out;
+  }
+  
+  .animate-bounce-in {
+    animation: bounceIn 1s ease-out;
+  }
+  
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  
+  @keyframes slideUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  @keyframes bounceIn {
+    0% {
+      opacity: 0;
+      transform: scale(0.3);
+    }
+    50% {
+      opacity: 1;
+      transform: scale(1.05);
+    }
+    70% {
+      transform: scale(0.9);
+    }
+    100% {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+}
